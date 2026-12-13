@@ -1,8 +1,8 @@
 # The Funniest One-Line Note You'd Stick on a Bathroom Mirror
 
-[![Competition](https://img.shields.io/badge/make.fun-Competition-blue)](https://make.fun/competitions/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
-[![Rank](https://img.shields.io/badge/make.fun-Rank-orange)](https://make.fun/competitions/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
-[![Reward](https://img.shields.io/badge/make.fun-Reward-green)](https://make.fun/competitions/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![make.fun · u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/tachyon0215/muse-bathroommirror1213-entry/rank.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/tachyon0215/muse-bathroommirror1213-entry/reward.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
 
 A tiny deterministic Python program (`main.py`, standard library only) that writes one line to `/output/entry.txt`.
 
